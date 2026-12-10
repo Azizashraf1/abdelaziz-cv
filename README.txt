@@ -1,0 +1,2 @@
+Open index.html after extracting the ZIP. Keep data.js and cvs/ beside it.
+To publish: create a GitHub repository, upload the contents (not the enclosing folder), then Settings > Pages > Deploy from a branch > main / root. Use the published HTTPS URL for one QR code. Obtain the owner's consent before publishing personal contact details. Update data.js and the corresponding PDF files together; keep the published URL unchanged.
